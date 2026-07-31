@@ -23,7 +23,7 @@ function cardHTML(p) {
     <div class="card-media">
       <span class="halo"></span>
       <img src="${p.img}" alt="${p.nome}" referrerpolicy="no-referrer" loading="lazy" decoding="async">
-      <span class="off">${p.off}</span>
+      ${p.vendas ? `<span class="off">${p.vendas}</span>` : ''}
     </div>
     <div class="card-body">
       <div class="meta-row">
@@ -33,7 +33,7 @@ function cardHTML(p) {
       <h3>${p.nome}</h3>
       <p class="blurb">${p.blurb}</p>
       <div class="buy-row">
-        <div class="price"><s>${p.precoAntigo}</s><b>${p.preco}</b></div>
+        <div class="price">${p.precoAntigo ? `<s>${p.precoAntigo}</s>` : ''}<b>${p.preco}</b></div>
         <span class="go">ver oferta
           <span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
             stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
@@ -167,8 +167,14 @@ if (page === 'vitrine') {
   const grid = document.getElementById('grid');
   const pag = document.getElementById('pagination');
   const count = document.getElementById('count');
-  const chips = document.querySelectorAll('.chip[data-filter]');
   const state = { tag: 'todos', page: 1 };
+
+  // chips de filtro gerados a partir das tags do catálogo
+  const filtros = document.getElementById('filters');
+  const tags = ['todos', ...new Set(PRODUTOS.map(p => p.tag))];
+  filtros.innerHTML = tags.map(t =>
+    `<button class="chip ${t === 'todos' ? 'on' : ''}" data-filter="${t}">${t === 'todos' ? 'tudo' : t}</button>`).join('');
+  const chips = filtros.querySelectorAll('.chip[data-filter]');
 
   const filtrados = () => PRODUTOS.filter(p => state.tag === 'todos' || p.tag === state.tag);
 

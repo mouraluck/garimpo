@@ -1,177 +1,174 @@
 /* ============================================================
-   ⭐ EDITE AQUI — seu catálogo de achados
+   ⭐ EDITE AQUI — seu catálogo de achados (ofertas reais Shopee)
    Este é o único arquivo que você precisa mexer no dia a dia.
 
    Campos de cada produto:
-   - nome / blurb ...... título e frase curta do card
-   - preco / precoAntigo / off ... preços exibidos (texto livre)
-   - loja .............. amazon | meli | shopee | magalu | kabum  (cor do selo)
-   - lojaNome .......... texto exibido no selo
-   - tag ............... tech | casa | estilo  (filtros da vitrine)
-   - glow .............. cor do brilho atrás do produto
-   - img ............... PNG com fundo transparente (troque pelos seus)
-   - link .............. SEU link de afiliado (amzn.to, mercadolivre.com/sec…)
+   - nome / blurb ...... título curto e frase do card
+   - preco ............. preço exibido (texto livre)
+   - precoAntigo ....... opcional; mostra riscado quando existir
+   - vendas ............ opcional; vira o selo do card ("10mil+ vendidos")
+   - loja / lojaNome ... selo da loja (amazon | meli | shopee | magalu | kabum)
+   - tag ............... categoria do filtro (os chips são gerados daqui)
+   - glow .............. cor do brilho atrás da foto
+   - img ............... foto do produto (CDN oficial da Shopee)
+   - link .............. SEU link de afiliado (s.shopee.com.br/…)
    - home: true ........ aparece na seção "garimpo de hoje" da página inicial
    ============================================================ */
 window.GARIMPO = {
   porPagina: 9,
   produtos: [
-    // ---------------- tech ----------------
+    // ---------------- beleza ----------------
     {
-      nome: "Fone On-Ear Bluetooth", blurb: "bateria de 40h e grave honesto",
-      preco: "R$ 279", precoAntigo: "R$ 349", off: "−20%",
-      loja: "amazon", lojaNome: "Amazon", tag: "tech", glow: "#5fe0ff",
-      img: "https://pngimg.com/uploads/headphones/headphones_PNG101920.png",
-      link: "https://www.amazon.com.br/s?k=fone+bluetooth+on+ear"
+      nome: "Kit Eudora Siàge Pro Cronology", blurb: "4 itens pra reconstruir o fio em casa",
+      preco: "R$ 69,99",
+      loja: "shopee", lojaNome: "Shopee", tag: "beleza", glow: "#c77bd6",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lz3gfi7o3llx14",
+      link: "https://s.shopee.com.br/7KvoyucAVe"
     },
     {
-      nome: "Fone ANC Premium", blurb: "silêncio de biblioteca, acabamento de grife",
-      preco: "R$ 1.499", precoAntigo: "R$ 1.899", off: "−21%",
-      loja: "amazon", lojaNome: "Amazon", tag: "tech", glow: "#ffb84d",
-      img: "https://pngimg.com/uploads/headphones/headphones_PNG101926.png",
-      link: "https://www.amazon.com.br/s?k=fone+anc"
+      nome: "Kit Lola Morte Súbita (4 itens)", blurb: "hidratação pesada pro cabelo sofrido",
+      preco: "R$ 117,83", vendas: "10mil+ vendidos", home: true,
+      loja: "shopee", lojaNome: "Shopee", tag: "beleza", glow: "#8b7bff",
+      img: "https://down-br.img.susercontent.com/file/6386e717a7ecc0fdd4c3ce6079160f78",
+      link: "https://s.shopee.com.br/7VFFBDbXAh"
     },
     {
-      nome: "Apple Watch SE 40mm", blurb: "o pulso inteligente sem pagar um rim",
-      preco: "R$ 1.899", precoAntigo: "R$ 2.499", off: "−24%",
-      loja: "amazon", lojaNome: "Amazon", tag: "tech", glow: "#8b7bff", home: true,
-      img: "https://pngimg.com/uploads/apple_watch/apple_watch_PNG1.png",
-      link: "https://www.amazon.com.br/s?k=apple+watch+se"
+      nome: "Secador Taiff Style Pro 2000W", blurb: "potência de salão na sua tomada",
+      preco: "R$ 261,48", vendas: "9mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "beleza", glow: "#5fd6f0",
+      img: "https://down-br.img.susercontent.com/file/sg-11134201-7rd3o-lvdht9gv21o2fc",
+      link: "https://s.shopee.com.br/70IyaIdRBc"
+    },
+    // ---------------- moda ----------------
+    {
+      nome: "Conjunto Cropped Malibu + Saia", blurb: "top bata e saia franzida, look pronto",
+      preco: "R$ 42,99", vendas: "5mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#ff8ab3",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf4lfbrgsef9f9",
+      link: "https://s.shopee.com.br/7AcOmbcnqf"
     },
     {
-      nome: "Apple Watch Series 10", blurb: "tela maior e carga rápida de verdade",
-      preco: "R$ 3.999", precoAntigo: "R$ 4.599", off: "−13%",
-      loja: "magalu", lojaNome: "Magalu", tag: "tech", glow: "#5fa8ff",
-      img: "https://pngimg.com/uploads/apple_watch/apple_watch_PNG13.png",
-      link: "https://www.magazineluiza.com.br/busca/apple+watch/"
+      nome: "Short Fitness Atletyca com Bolso", blurb: "cabe o celular no treino e na corrida",
+      preco: "R$ 39,90", vendas: "10mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#c8ff4d",
+      img: "https://down-br.img.susercontent.com/file/sg-11134201-8227c-mhkz4fsnot1d47",
+      link: "https://s.shopee.com.br/6fg8Bgehra"
     },
     {
-      nome: "Controle Pro Sem Fio", blurb: "resposta instantânea e grip de verdade",
-      preco: "R$ 499", precoAntigo: "R$ 699", off: "−29%",
-      loja: "kabum", lojaNome: "KaBuM!", tag: "tech", glow: "#c8ff4d", home: true,
-      img: "https://pngimg.com/uploads/gamepad/gamepad_PNG16.png",
-      link: "https://www.kabum.com.br/busca/controle-sem-fio"
+      nome: "Conjunto Lanzinha Cropped + Saia Midi", blurb: "lãzinha de inverno com fenda lateral",
+      preco: "R$ 60,79", vendas: "2mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#8b7bff",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8xp48uerebdef",
+      link: "https://s.shopee.com.br/6pzYNze4Wd"
     },
     {
-      nome: "Controle Gamer PC & Mobile", blurb: "custo-benefício pra jogar em tudo",
-      preco: "R$ 199", precoAntigo: "R$ 279", off: "−29%",
-      loja: "shopee", lojaNome: "Shopee", tag: "tech", glow: "#ff7a59",
-      img: "https://pngimg.com/uploads/gamepad/gamepad_PNG11.png",
-      link: "https://shopee.com.br/search?keyword=controle%20gamer"
+      nome: "Óculos Esportivo Pace UV400", blurb: "pro pedal, pra corrida e pro verão",
+      preco: "R$ 59,99",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#ff9f2e",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbpry0ui1difd6",
+      link: "https://s.shopee.com.br/6L3Hn4fyXY"
     },
     {
-      nome: "Caixa Bluetooth Extra Bass", blurb: "grave que sacode a laje inteira",
-      preco: "R$ 549", precoAntigo: "R$ 749", off: "−27%",
-      loja: "magalu", lojaNome: "Magalu", tag: "tech", glow: "#5fe0ff", home: true,
-      img: "https://pngimg.com/uploads/wireless_speaker/wireless_speaker_PNG14.png",
-      link: "https://www.magazineluiza.com.br/busca/caixa+de+som+bluetooth/"
+      nome: "Escapulário São Bento Prata 925", blurb: "banho de prata, fé no detalhe",
+      preco: "R$ 32,90", vendas: "4mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#5fd6f0",
+      img: "https://down-br.img.susercontent.com/file/cfa5857f1055c9c8d40ff626979b75ad",
+      link: "https://s.shopee.com.br/6VMhzNfLCb"
     },
     {
-      nome: "Caixa Acústica Vintage", blurb: "som e visual de palco na estante",
-      preco: "R$ 1.299", precoAntigo: "R$ 1.649", off: "−21%",
-      loja: "amazon", lojaNome: "Amazon", tag: "tech", glow: "#ffb84d",
-      img: "https://pngimg.com/uploads/wireless_speaker/wireless_speaker_PNG15.png",
-      link: "https://www.amazon.com.br/s?k=caixa+de+som+vintage"
+      nome: "Óculos Dubai Redondo Retrô UV400", blurb: "redondinho clássico, cara de blogueira",
+      preco: "R$ 54,99",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#ff9f2e",
+      img: "https://down-br.img.susercontent.com/file/12ffc022c89f9478ca8e84ea0f8c7ae7",
+      link: "https://s.shopee.com.br/60QROShFDW"
     },
     {
-      nome: "Speaker Portátil Mini", blurb: "cabe no bolso, toca o rolê inteiro",
-      preco: "R$ 199", precoAntigo: "R$ 259", off: "−23%",
-      loja: "meli", lojaNome: "Mercado Livre", tag: "tech", glow: "#8b7bff",
-      img: "https://pngimg.com/uploads/wireless_speaker/wireless_speaker_PNG12.png",
-      link: "https://lista.mercadolivre.com.br/caixa-som-portatil"
+      nome: "Conjunto Suplex Top + Short", blurb: "cintura alta que segura o treino pesado",
+      preco: "R$ 72,00",
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#8b7bff",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lyxp73wu58ap4b",
+      link: "https://s.shopee.com.br/5VUAnXj9EV"
     },
     {
-      nome: "iPhone 16 128GB", blurb: "câmera nova e bateria pro dia todo",
-      preco: "R$ 4.599", precoAntigo: "R$ 5.399", off: "−15%",
-      loja: "amazon", lojaNome: "Amazon", tag: "tech", glow: "#5fe0ff",
-      img: "https://pngimg.com/uploads/iphone16/iphone16_PNG1.png",
-      link: "https://www.amazon.com.br/s?k=iphone+16"
+      nome: "Regata Poliamida com Bojo", blurb: "alça fina premium, do treino ao casual",
+      preco: "R$ 39,96", vendas: "30mil+ vendidos", home: true,
+      loja: "shopee", lojaNome: "Shopee", tag: "moda", glow: "#5fd6f0",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ly3q2rbkwljr76",
+      link: "https://s.shopee.com.br/AUsqkjQ75V"
+    },
+    // ---------------- bebê ----------------
+    {
+      nome: "Kit Tricô Bebê: Touca, Luva e Sapatinho", blurb: "enxoval quentinho pro recém-nascido",
+      preco: "R$ 54,99", vendas: "2mil+ vendidos", home: true,
+      loja: "shopee", lojaNome: "Shopee", tag: "bebê", glow: "#7fe0c3",
+      img: "https://down-br.img.susercontent.com/file/346b160c28149382e563c5c57129f1c0",
+      link: "https://s.shopee.com.br/6AjralgbsZ"
     },
     {
-      nome: "iPhone 16 Pro 256GB", blurb: "titânio, zoom 5x e frame de cinema",
-      preco: "R$ 7.399", precoAntigo: "R$ 8.299", off: "−11%",
-      loja: "magalu", lojaNome: "Magalu", tag: "tech", glow: "#ffb84d",
-      img: "https://pngimg.com/uploads/iphone16/iphone16_PNG11.png",
-      link: "https://www.magazineluiza.com.br/busca/iphone+16+pro/"
+      nome: "Macacão Bebê Ursinho Bear", blurb: "marrom ursinho pro mesversário",
+      preco: "R$ 21,90", vendas: "3mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "bebê", glow: "#c9a06d",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf19fgz09m2v15",
+      link: "https://s.shopee.com.br/5fnazqiVtU"
     },
     // ---------------- casa ----------------
     {
-      nome: "Cafeteira de Cápsula", blurb: "espresso de cafeteria às 6h da manhã",
-      preco: "R$ 399", precoAntigo: "R$ 599", off: "−33%",
-      loja: "meli", lojaNome: "Mercado Livre", tag: "casa", glow: "#ffb84d", home: true,
-      img: "https://pngimg.com/uploads/coffee_machine/coffee_machine_PNG102188.png",
-      link: "https://lista.mercadolivre.com.br/cafeteira-capsula"
+      nome: "Jogo de Lençol 400 Fios", blurb: "extra macio, do berço ao king",
+      preco: "R$ 12,60", vendas: "900mil+ vendidos", home: true,
+      loja: "shopee", lojaNome: "Shopee", tag: "casa", glow: "#ff8ab3",
+      img: "https://down-br.img.susercontent.com/file/br-11134201-23010-9kp03brg4xmv68",
+      link: "https://s.shopee.com.br/5q71C9hsYX"
     },
     {
-      nome: "Espresso Automática", blurb: "do grão à xícara apertando um botão",
-      preco: "R$ 2.799", precoAntigo: "R$ 3.499", off: "−20%",
-      loja: "amazon", lojaNome: "Amazon", tag: "casa", glow: "#c9a06d",
-      img: "https://pngimg.com/uploads/coffee_machine/coffee_machine_PNG102186.png",
-      link: "https://www.amazon.com.br/s?k=cafeteira+espresso+automatica"
+      nome: "Jogo de Panelas Antiaderente 8 Peças", blurb: "kit teflon completo pra cozinha inteira",
+      preco: "R$ 129,99", vendas: "1mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "casa", glow: "#ff9f2e",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mg2a2bbp9wxzc3",
+      link: "https://s.shopee.com.br/9zwa9oS16Q"
     },
     {
-      nome: "Cafeteira Multibebidas", blurb: "coado, espresso e até café gelado",
-      preco: "R$ 649", precoAntigo: "R$ 899", off: "−28%",
-      loja: "magalu", lojaNome: "Magalu", tag: "casa", glow: "#5fe0ff",
-      img: "https://pngimg.com/uploads/coffee_machine/coffee_machine_PNG102184.png",
-      link: "https://www.magazineluiza.com.br/busca/cafeteira/"
-    },
-    // ---------------- estilo ----------------
-    {
-      nome: "Mochila Urbana 25L", blurb: "engole notebook, garrafa e o caos do dia",
-      preco: "R$ 229", precoAntigo: "R$ 329", off: "−30%",
-      loja: "shopee", lojaNome: "Shopee", tag: "estilo", glow: "#c8ff4d", home: true,
-      img: "https://pngimg.com/uploads/backpack/backpack_PNG6314.png",
-      link: "https://shopee.com.br/search?keyword=mochila%20urbana"
+      nome: "Lixeira Inox 5L + Escova Sanitária", blurb: "banheiro com cara de hotel",
+      preco: "R$ 29,90",
+      loja: "shopee", lojaNome: "Shopee", tag: "casa", glow: "#5fd6f0",
+      img: "https://down-br.img.susercontent.com/file/sg-11134201-82598-mg2bpdr4bgg8ee",
+      link: "https://s.shopee.com.br/AAG0M7RNlT"
     },
     {
-      nome: "Mochila Trilha 30L", blurb: "feita pra trilha, adotada pela cidade",
-      preco: "R$ 349", precoAntigo: "R$ 449", off: "−22%",
-      loja: "meli", lojaNome: "Mercado Livre", tag: "estilo", glow: "#5fe0ff",
-      img: "https://pngimg.com/uploads/backpack/backpack_PNG6310.png",
-      link: "https://lista.mercadolivre.com.br/mochila-trilha"
+      nome: "Maleta de Ferramentas 108 Peças", blurb: "soquete, catraca e chave pra tudo",
+      preco: "R$ 79,99", vendas: "3mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "casa", glow: "#ff9f2e",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-maon2sjftq7tf7",
+      link: "https://s.shopee.com.br/9fJjlCTHmO"
     },
     {
-      nome: "Mochila Minimal Preta", blurb: "minimalista até no peso",
-      preco: "R$ 189", precoAntigo: "R$ 249", off: "−24%",
-      loja: "shopee", lojaNome: "Shopee", tag: "estilo", glow: "#8b7bff",
-      img: "https://pngimg.com/uploads/backpack/backpack_PNG6313.png",
-      link: "https://shopee.com.br/search?keyword=mochila%20preta"
+      nome: "Jogo de Toalhas Dohler 4 Peças", blurb: "algodão felpudo que seca de verdade",
+      preco: "R$ 139,89", vendas: "1mil+ vendidos",
+      loja: "shopee", lojaNome: "Shopee", tag: "casa", glow: "#8b7bff",
+      img: "https://down-br.img.susercontent.com/file/sg-11134201-82615-mjphye1hy60w1c",
+      link: "https://s.shopee.com.br/9pd9xVSeRR"
     },
     {
-      nome: "Tênis Cano Alto Amarelo", blurb: "o amarelo que segura qualquer fit",
-      preco: "R$ 279", precoAntigo: "R$ 399", off: "−30%",
-      loja: "meli", lojaNome: "Mercado Livre", tag: "estilo", glow: "#ffe14d", home: true,
-      img: "https://pngimg.com/uploads/converse/converse_PNG10.png",
-      link: "https://lista.mercadolivre.com.br/tenis-cano-alto"
+      nome: "Mop Spray com Reservatório", blurb: "borrifa e passa — limpeza num gesto",
+      preco: "R$ 76,50",
+      loja: "shopee", lojaNome: "Shopee", tag: "casa", glow: "#7fe0c3",
+      img: "https://down-br.img.susercontent.com/file/sg-11134201-7ra3y-m4ksm5ojyxvo38",
+      link: "https://s.shopee.com.br/9KgtMaUYSM"
     },
+    // ---------------- pet ----------------
     {
-      nome: "Tênis Cano Alto Clássico", blurb: "o clássico que nunca errou",
-      preco: "R$ 249", precoAntigo: "R$ 349", off: "−29%",
-      loja: "meli", lojaNome: "Mercado Livre", tag: "estilo", glow: "#8b7bff",
-      img: "https://pngimg.com/uploads/converse/converse_PNG1.png",
-      link: "https://lista.mercadolivre.com.br/tenis-cano-alto-preto"
+      nome: "Escova a Vapor Pet 3 em 1", blurb: "tira pelo de gato e cão sem drama",
+      preco: "R$ 9,89", vendas: "20mil+ vendidos", home: true,
+      loja: "shopee", lojaNome: "Shopee", tag: "pet", glow: "#c8ff4d",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mftollqr9kp096",
+      link: "https://s.shopee.com.br/5LAkbEjmZS"
     },
+    // ---------------- tech ----------------
     {
-      nome: "Tênis Skate Old School", blurb: "do skate pro date sem trocar de tênis",
-      preco: "R$ 299", precoAntigo: "R$ 399", off: "−25%",
-      loja: "amazon", lojaNome: "Amazon", tag: "estilo", glow: "#8b7bff",
-      img: "https://pngimg.com/uploads/vans/vans_PNG13.png",
-      link: "https://www.amazon.com.br/s?k=tenis+skate"
-    },
-    {
-      nome: "Tênis Skate Navy", blurb: "o azul que combina com tudo",
-      preco: "R$ 319", precoAntigo: "R$ 419", off: "−24%",
-      loja: "shopee", lojaNome: "Shopee", tag: "estilo", glow: "#5fe0ff",
-      img: "https://pngimg.com/uploads/vans/vans_PNG15.png",
-      link: "https://shopee.com.br/search?keyword=tenis%20navy"
-    },
-    {
-      nome: "Sapato Brogue de Couro", blurb: "couro de verdade pro dia de reunião",
-      preco: "R$ 399", precoAntigo: "R$ 549", off: "−27%",
-      loja: "meli", lojaNome: "Mercado Livre", tag: "estilo", glow: "#ffb84d",
-      img: "https://pngimg.com/uploads/men_shoes/men_shoes_PNG7482.png",
-      link: "https://lista.mercadolivre.com.br/sapato-brogue"
+      nome: "Fone Bluetooth J760 ANC", blurb: "sem fio, com cancelamento de ruído",
+      preco: "R$ 40,26", vendas: "3mil+ vendidos", home: true,
+      loja: "shopee", lojaNome: "Shopee", tag: "tech", glow: "#8b7bff",
+      img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m213f34s5i3o3f",
+      link: "https://s.shopee.com.br/AKZQYQQkQS"
     },
   ],
 };
