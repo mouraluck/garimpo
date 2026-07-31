@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vitrine completa — garimpo⭑</title>
+<meta name="description" content="Todos os achados do garimpo: tech, casa e estilo, com preço conferido e link direto pra loja oficial.">
+<meta property="og:title" content="vitrine completa — garimpo⭑">
+<meta property="og:description" content="Todos os achados do garimpo, com preço conferido e link direto pra loja oficial.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4f2ec">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="%230b0b0f"/><text x="50" y="72" font-size="64" text-anchor="middle">⭑</text><style>text{fill:%23c8ff4d;font-family:sans-serif}</style></svg>'>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="vitrine">
+
+<div class="aurora" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">garimpo<span class="star">⭑</span></a>
+    <nav class="nav-links" aria-label="navegação">
+      <a href="index.html#vitrine">achados de hoje</a>
+      <a href="vitrine.html" class="atual" aria-current="page">vitrine completa</a>
+      <a href="index.html#como">como funciona</a>
+    </nav>
+    <!-- TROQUE: seu instagram/tiktok -->
+    <a class="btn btn-primary" href="#" rel="noopener">me segue <span class="arr">↗</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- ==================== VITRINE COMPLETA ==================== -->
+  <section class="container catalog" id="catalogo">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> a vitrine completa</span>
+        <h2>todos os achados</h2>
+        <p class="count" id="count"></p>
+      </div>
+      <div class="filters" role="group" aria-label="filtrar por categoria">
+        <button class="chip on" data-filter="todos">tudo</button>
+        <button class="chip" data-filter="tech">tech</button>
+        <button class="chip" data-filter="casa">casa</button>
+        <button class="chip" data-filter="estilo">estilo</button>
+      </div>
+    </div>
+    <div class="grid" id="grid">
+      <noscript><p style="color:var(--muted)">Ative o JavaScript pra ver a vitrine completa.</p></noscript>
+    </div>
+    <nav class="pagination" id="pagination" aria-label="páginas da vitrine"></nav>
+  </section>
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-mark" aria-hidden="true">garimpo⭑</div>
+    <div class="foot-row">
+      <!-- TROQUE: suas redes -->
+      <div class="foot-links">
+        <a href="#" rel="noopener">instagram ↗</a>
+        <a href="#" rel="noopener">tiktok ↗</a>
+        <a href="#" rel="noopener">youtube ↗</a>
+      </div>
+      <p class="disclaimer">Este site participa de programas de afiliados. Ao comprar pelos links,
+        posso receber uma comissão da loja parceira, <strong>sem nenhum custo adicional pra você</strong>.
+        Preços e disponibilidade podem mudar sem aviso — confira sempre o valor final na loja.</p>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 garimpo⭑ — todos os achados reservados</span>
+      <span>feito com café e critério ☕</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== DADOS + LIBS ==================== -->
+<script src="assets/data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.17/dist/motion.js"></script>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js" } }
+</script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
